@@ -1,0 +1,200 @@
+{
+  "id": "port-house-chop-shop",
+  "mode": "preview",
+  "brand": {
+    "name": "The Port House",
+    "legal": "The Port House Social Bar & Kitchen",
+    "city": "Burlington",
+    "address": "2020 Lakeshore Rd, Burlington, ON L7R 4G8",
+    "phone": "289-337-9119",
+    "email": "info@theporthouse.ca",
+    "site": "https://theporthouse.ca/",
+    "handle": "@porthouseb",
+    "logo": "assets/logo.png",
+    "icon": "assets/icon.png",
+    "favicon": "assets/favicon.ico",
+    "colours": {
+      "bg": "#07113A",
+      "panel": "#122056",
+      "accent": "#DBA900",
+      "ink": "#FFFFFF",
+      "muted": "#B9C0DA",
+      "good": "#7CF08F",
+      "bad": "#FF7A6B"
+    },
+    "fonts": {
+      "display": {
+        "family": "Barlow Condensed",
+        "files": {
+          "600": "assets/fonts/barlow-condensed-600-latin.woff2",
+          "700": "assets/fonts/barlow-condensed-700-latin.woff2"
+        }
+      },
+      "body": {
+        "family": "Open Sans",
+        "files": {
+          "400 700": "assets/fonts/open-sans-latin.woff2"
+        }
+      }
+    }
+  },
+  "game": {
+    "title": "Chop Shop",
+    "tagline": "60 seconds of prep. Chop what's fresh, skip what's burnt.",
+    "how": [
+      "Swipe across the ingredients to chop them.",
+      "Three or more in one swipe scores extra. Clear a whole prep ticket for +5.",
+      "Skip the burnt ones. They dull your knife for a second."
+    ],
+    "tuned": "8391d9d5",
+    "ingredients": {
+      "tomato": {
+        "label": "Tomato",
+        "colour": "#D8402B"
+      },
+      "onion": {
+        "label": "Onion",
+        "colour": "#E9DDF0"
+      },
+      "jalapeno": {
+        "label": "Jalapeño",
+        "colour": "#4E9A3B"
+      },
+      "lime": {
+        "label": "Lime",
+        "colour": "#9CCB3B"
+      },
+      "cilantro": {
+        "label": "Cilantro",
+        "colour": "#3F8F3A"
+      },
+      "garlic": {
+        "label": "Garlic",
+        "colour": "#F2EAD8"
+      },
+      "basil": {
+        "label": "Basil",
+        "colour": "#2F7D32"
+      },
+      "mushroom": {
+        "label": "Mushroom",
+        "colour": "#C9B49A"
+      }
+    },
+    "dishes": [
+      {
+        "name": "Port House Nachos",
+        "prep": [
+          "tomato",
+          "onion",
+          "jalapeno"
+        ]
+      },
+      {
+        "name": "Birria Beef Tacos",
+        "prep": [
+          "onion",
+          "cilantro",
+          "lime"
+        ]
+      },
+      {
+        "name": "Bruschetta",
+        "prep": [
+          "tomato",
+          "garlic"
+        ]
+      },
+      {
+        "name": "Truffle Mushroom",
+        "prep": [
+          "mushroom",
+          "garlic"
+        ]
+      },
+      {
+        "name": "Margherita",
+        "prep": [
+          "tomato",
+          "basil"
+        ]
+      },
+      {
+        "name": "Chicken Pesto",
+        "prep": [
+          "mushroom",
+          "onion"
+        ]
+      }
+    ]
+  },
+  "prizes": {
+    "slowNight": "Tuesday",
+    "terms": "Dine in, food only, one per table.",
+    "everyone": {
+      "id": "bruschetta",
+      "name": "Free bruschetta with any main",
+      "short": "Free bruschetta",
+      "value": 16
+    },
+    "tiers": [
+      {
+        "id": "main",
+        "min": 460,
+        "name": "A main on us",
+        "short": "Free main",
+        "value": 28,
+        "perWeek": 5
+      },
+      {
+        "id": "app",
+        "min": 445,
+        "name": "An appetizer on us",
+        "short": "Free appetizer",
+        "value": 20,
+        "perWeek": 10
+      },
+      {
+        "id": "dessert",
+        "min": 430,
+        "name": "Dessert on us",
+        "short": "Free dessert",
+        "value": 14,
+        "perWeek": 20
+      }
+    ],
+    "weekly": {
+      "name": "Dinner for two",
+      "short": "Dinner for two",
+      "value": 80,
+      "count": 1
+    }
+  },
+  "cta": {
+    "label": "Book a table",
+    "url": "https://theporthouse.ca/?utm_source=game&utm_medium=game&utm_campaign=port-house-chop-shop"
+  },
+  "rules": {
+    "regions": "Ontario",
+    "adultAge": 18,
+    "start": "[start date]",
+    "end": "[end date]",
+    "onePer": "week",
+    "expiryDays": 30,
+    "privacyUrl": "[privacy page link]"
+  },
+  "consent": {
+    "email": "Email me Port House news and offers. Unsubscribe any time.",
+    "text": "Text me Port House offers. Reply STOP to end."
+  },
+  "share": {
+    "line": "Can you beat me?",
+    "url": "chopshop.damora.ca"
+  },
+  "board": {
+    "size": 10
+  },
+  "analytics": {
+    "gtm": ""
+  }
+}

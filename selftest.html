@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- Replay self-test (Damora Games kit template). Copy to the game folder as selftest.html. No inline script, so it runs
+     under the preview CSP. Open /selftest.html on a phone: every round should say ok. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<title>Replay self-test</title>
+<style>
+  body { margin: 0; padding: 28px 20px; background: #10131c; color: #fff; font: 16px/1.5 system-ui, sans-serif; }
+  h1 { font-size: 22px; margin: 0 0 12px; }
+  #verdict { font-size: 28px; font-weight: 800; margin: 16px 0; }
+  .ok { color: #7cf08f; } .bad { color: #ff7a6b; }
+  pre { font-size: 13px; color: #c9cce0; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<h1>Replay self-test</h1>
+<div id="verdict">Running</div>
+<pre id="out"></pre>
+<script src="kit/seed.js"></script>
+<script src="round.js"></script>
+<script src="kit/selftest.js"></script>
+</body>
+</html>
